@@ -1,0 +1,12 @@
+[
+  { "name": "DS", "duration": "3 weeks", "fees": 3000 },
+  { "name": "DS2", "duration": "3 weeks", "fees": 3000 },
+  { "name": "DS", "duration": "3 weeks", "fees": 3000 },
+  { "name": "DS2", "duration": "3 weeks", "fees": 3000 },
+  { "name": "DS", "duration": "3 weeks", "fees": 3000 },
+  { "name": "DS2", "duration": "3 weeks", "fees": 3000 },
+  { "name": "DS", "duration": "3 weeks", "fees": 3000 },
+  { "name": "DS2", "duration": "3 weeks", "fees": 3000 },
+  { "name": "Test Course", "duration": "Test", "fees": "Test" },
+  { "name": "Test Course2", "duration": "Test2", "fees": "Test2" }
+]
